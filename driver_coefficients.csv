@@ -1,0 +1,30 @@
+,coef
+Contract_Two year,-1.2584405323655095
+tenure,-0.7911078966778093
+Contract_One year,-0.6872382813692146
+PhoneService_Yes,-0.46314036485228677
+OnlineSecurity_Yes,-0.3502866349994654
+MonthlyCharges,-0.34240247463333084
+MultipleLines_No phone service,-0.3019079016270659
+TechSupport_Yes,-0.30067307605476223
+Dependents_Yes,-0.23218304369966644
+DeviceProtection_No internet service,-0.16733638979869528
+TechSupport_No internet service,-0.16733638979869528
+StreamingMovies_No internet service,-0.16733638979869528
+StreamingTV_No internet service,-0.16733638979869528
+InternetService_No,-0.16733638979869528
+OnlineSecurity_No internet service,-0.16733638979869528
+OnlineBackup_No internet service,-0.16733638979869528
+OnlineBackup_Yes,-0.08975112939862538
+PaymentMethod_Credit card (automatic),-0.03778292658275026
+Partner_Yes,-0.008083501104966662
+gender_Male,0.006904483787933715
+DeviceProtection_Yes,0.046427180205312765
+PaymentMethod_Mailed check,0.1180249767991967
+SeniorCitizen_Yes,0.18256461226750165
+PaymentMethod_Electronic check,0.3469585843225225
+StreamingTV_Yes,0.3670501648795176
+MultipleLines_Yes,0.3681827753490091
+PaperlessBilling_Yes,0.4011028499369071
+StreamingMovies_Yes,0.42342872474215193
+InternetService_Fiber optic,1.1688789290899118
